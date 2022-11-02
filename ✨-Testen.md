@@ -1,0 +1,1 @@
+Testen - bijvoorbeeld: Unit testing (TDD), System test, User test, device lab test, A\B testing.
