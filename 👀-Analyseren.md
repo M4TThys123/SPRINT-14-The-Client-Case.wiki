@@ -2,7 +2,7 @@ Analyseren - bijvoorbeeld: grip krijgen op een taak door gesprekken met een opdr
 
 In de anlysefase heb ik grip op de taak door het maken van een todo lijst in de issues maken. Het is de bedoeling dat ik een redesign maak van mijn visitekaartje op basis van een headless CMS en een framework. Ik ga dat doen met ```Svelte``` en ```Prismic.io```.
 
-# Feature list
+# [🛑 Issues](https://github.com/M4TThys123/SPRINT-14-The-Client-Case/issues)
 * [#1]() Sketch a design
 * [#2]() Create a custom type in Primsic.io
 * [#3]() Create a document in Prismic.io
