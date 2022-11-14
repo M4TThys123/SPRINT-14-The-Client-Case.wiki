@@ -1,16 +1,14 @@
-Analyseren - bijvoorbeeld: grip krijgen op een taak door gesprekken met een opdrachtgever, schrijven van een debriefing, maken van een todo lijst, inventarisatie van bestaande informatie, overzicht creëren, plannen, definition of done etc.
+Deze sprint is het de bedoeling dat ik een website maak voor CMD met `SvelteKit` op basis van `Prismic.io`. Ik heb mij vooral gefocust op de navigatie. Een groot deel van de analyse fase heb ik doorloopt bij de [Content First Deeltaak](https://github.com/M4TThys123/SPRINT-14-Content-First/wiki). Echter heb ik wel nog een feature lijst opgesteld en op basis daarvan heb ik mijn issues aangemaakt.
 
-Deze sprint is het de bedoeling dat ik een website maak voor CMD met `SvelteKit` op basis van `Prismic.io`. Ik heb mij vooral gefocust op de navigatie. Een groot deel van de analyse fase heb ik doorloopt bij de [Content First Deeltaak](https://github.com/M4TThys123/SPRINT-14-Content-First/wiki). Echter heb ik wel nog een feature lijst opgesteld en op basis daarvan heb ik mijn issues aangemaakt. 
-
-In de anlysefase heb ik grip op de taak door het maken van een todo lijst in de issues maken. Het is de bedoeling dat ik een redesign maak van mijn visitekaartje op basis van een headless CMS en een framework. Ik ga dat doen met ```Svelte``` en ```Prismic.io```.
 
 # [Lijst van 🛑 Issues](https://github.com/M4TThys123/SPRINT-14-The-Client-Case/issues)
-* [#1]() Sketch a design
-* [#2]() Create a custom type in Primsic.io
-* [#3]() Create a document in Prismic.io
-* [#4]() Create a Sveltekit app
-* [#5]() Make a SvetleKit - Primsic.io connection
-* [#6]() Fetch Prismic.io data
+* [#1](https://github.com/M4TThys123/SPRINT-14-The-Client-Case/issues/1) Sketch a design
+* [#2](https://github.com/M4TThys123/SPRINT-14-The-Client-Case/issues/2) Finish content first deeltaak
+* [#3](https://github.com/M4TThys123/SPRINT-14-The-Client-Case/issues/3)  Create 💾 Datamodel #3 
+* [#4](https://github.com/M4TThys123/SPRINT-14-The-Client-Case/issues/4) Create `custom types` in Prismic.io
+* [#5](https://github.com/M4TThys123/SPRINT-14-The-Client-Case/issues/5) Create `homepage` in Prismic.io
+* [#6](https://github.com/M4TThys123/SPRINT-14-The-Client-Case/issues/6) Create `hoofdstuk` document in Prismic.io 
+* [#7](https://github.com/M4TThys123/SPRINT-14-The-Client-Case/issues/7) Create `paragraaf` documents in Prismic.io 
 
 
 # Coding conventies
