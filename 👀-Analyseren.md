@@ -1,7 +1,8 @@
 Analyseren - bijvoorbeeld: grip krijgen op een taak door gesprekken met een opdrachtgever, schrijven van een debriefing, maken van een todo lijst, inventarisatie van bestaande informatie, overzicht creëren, plannen, definition of done etc.
 
+Deze sprint is het de bedoeling dat ik een website maak voor CMD met `SvelteKit` op basis van `Prismic.io`. Ik heb mij vooral gefocust op de navigatie. Een groot deel van de analyse fase heb ik doorloopt bij de [Content First Deeltaak](https://github.com/M4TThys123/SPRINT-14-Content-First/wiki). Echter heb ik wel nog een feature lijst opgesteld en op basis daarvan heb ik mijn issues aangemaakt. 
+
 In de anlysefase heb ik grip op de taak door het maken van een todo lijst in de issues maken. Het is de bedoeling dat ik een redesign maak van mijn visitekaartje op basis van een headless CMS en een framework. Ik ga dat doen met ```Svelte``` en ```Prismic.io```.
-## [Lijst van 🛑 Issues](https://github.com/M4TThys123/SPRINT-14-The-Client-Case/issues)
 
 # [Lijst van 🛑 Issues](https://github.com/M4TThys123/SPRINT-14-The-Client-Case/issues)
 * [#1]() Sketch a design
