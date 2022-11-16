@@ -190,9 +190,6 @@ function handleNav() {
   }
 ```
 
-### Versie 3 & 4
-![V3-4](https://user-images.githubusercontent.com/70703948/202316723-08c88ff5-3652-42f7-8100-798ef56c8115.png)
-
 - In v2 heb ik een `array` gemaakt waar alle paragrafen van hoofdstuk 1 in staan.
 ```JavaScript
   const hoofdstuk1 = [
@@ -205,6 +202,11 @@ function handleNav() {
     },
 ]
 ```
+
+
+### Versie 3 & 4
+![V3-4](https://user-images.githubusercontent.com/70703948/202316723-08c88ff5-3652-42f7-8100-798ef56c8115.png)
+
 - In v3 heb ik hoofdstuk `buttons` met een `on:click` functie.
 ```html
     <button on:click={navButtonEen}>H1</button>
