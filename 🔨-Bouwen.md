@@ -13,12 +13,116 @@ Ik heb een `single type` gemaakt voor de homepage en een `repeatable type` voor 
 ![Schermafbeelding 2022-11-11 om 01 40 41](https://user-images.githubusercontent.com/70703948/201235494-d87bc4ed-4557-4bb5-a6e6-44b8b4f5a4a6.png)
 
 
-## [#5](https://github.com/M4TThys123/SPRINT-14-The-Client-Case/issues/5) Create homepage in Prismic.io
-## [#6](https://github.com/M4TThys123/SPRINT-14-The-Client-Case/issues/6) Create hoofdstuk document in Prismic.io
-## [#7](https://github.com/M4TThys123/SPRINT-14-The-Client-Case/issues/7) Create paragraaf documents in Prismic.io
+## [#5](https://github.com/M4TThys123/SPRINT-14-The-Client-Case/issues/5) Create homepage in Prismic.io 🏠
+Vervolgens ben ik de `homepage` gaan invullen met mijn data.
+<img width="962" alt="Schermafbeelding 2022-11-16 om 13 00 41" src="https://user-images.githubusercontent.com/70703948/202175450-8aedb445-3b67-4609-a3af-8e223abc3707.png">
+Hier zie je dat ik de placeholders heb gevuld met de content. 
+
+## [#7](https://github.com/M4TThys123/SPRINT-14-The-Client-Case/issues/7) Create paragraaf documents in Prismic.io ⚡️
+Daarna ben ik de `docs` gaan invullen met mijn data.
+<img width="962" alt="Schermafbeelding 2022-11-16 om 13 04 52" src="https://user-images.githubusercontent.com/70703948/202176274-d6f078ac-a897-4ec1-a2a1-5cc1dc3f99c0.png">
+Hier zie je weer dat ik de placeholders heb gevuld met de content. 
+
 ## [#8](https://github.com/M4TThys123/SPRINT-14-The-Client-Case/issues/8) Create a SvetleKit Application
+### **Setup in de terminal**
+```css
+npm create svelte@latest my-app
+```
+
+### Selecteer de map en installeer  de dependencies
+```css
+npm install
+```
+
+### Run de app in dev mode
+```css
+npm run dev
+```
+Nu kun je de app openen in je browser [http://localhost:5173/](http://localhost:5173/)
+### Make a new homepage
+
+In SvelteKit is elke pagina een Svelte component. Svelte components kun je herkennen aan de `.svelte` extension. Pages zetten we in `~/src/routes`, en elk component in deze map is een pagina in je app.
+
+Om te starten overschrijven we de inhoud van `~/src/routes/+page.svelte` (homepage).
+
 ## [#9](https://github.com/M4TThys123/SPRINT-14-The-Client-Case/issues/9) Make a SvetleKit - Primsic.io connection
+We gaan gebruik maken van twee packages om te werken met Prismic in Svelte.
+- `@prismicio/client` is voor het fetching van content uit de API
+```css
+npm install -D @prismicio/client @prismicio/helpers
+```
+
+### prismicClient.js
+
+Maak vervolgens een nieuwe directory in `/src`, in `/vendors` genaamd `/lib`. Daarin maak je een nieuwe file genaamd `prismicClient.js`, en plak deze code:
+
+`~/src/lib/vendors/prismicClient.js`
+
+```jsx
+import * as prismic from '@prismicio/client'
+
+// Update your repository name here
+const repositoryName = ''
+
+const createClient = (params) => {
+  const client = prismic.createClient(repositoryName, params)
+
+  return client
+}
+
+export default createClient
+```
+
+
+
+Het `prismicClient.js` file zorgt er voor dat je instellingen kunt meegeven voor je Prismic API connection.
+
 ## [#10](https://github.com/M4TThys123/SPRINT-14-The-Client-Case/issues/10) Fetch Prismic.io data
+### +page.js
+
+Nu gaan we een endpoint maken om content te fetchen van de repo. Maak het bestand `+page.js`, en plak deze code:
+
+`~/src/routes/+page.js`
+
+```jsx
+import createClient from '$lib/prismicio'
+
+export async function get({ fetch }) {
+  const client = createClient({ fetch })
+  const document = await client.getByUID('page', 'homepage')
+
+  if (document)
+    return {
+      body: {
+        document,
+      },
+    }
+
+  return {
+    status: 404,
+  }
+}
+```
+
+Deze endpoint heet +`Page.js`. Deze queriet de API voor een homepage component. Als het een document vind, geeft het deze terug. Anders geeft het een error.
+
+### +page.svelte
+
+Nu gaan de raw API response ophalen d.m.v. `stringify` om te kijken of de api goed verbonden is. Dot gaan we doen in  `+page.svelte`
+
+```html
+<script>
+  export let data;
+</script>
+
+<main>
+  <div class="container">
+    <h1>Homepage</h1>
+    <pre>{JSON.stringify(data.documents, null, 2)}</pre>
+  </div>
+</main>
+```
+
 ## [#11](https://github.com/M4TThys123/SPRINT-14-The-Client-Case/issues/11) Render basic Prismic.io data in Sveltekit
 ## [#12](https://github.com/M4TThys123/SPRINT-14-The-Client-Case/issues/12) Learn how to render data using the @primicio/helpers package 
 ## [#13](https://github.com/M4TThys123/SPRINT-14-The-Client-Case/issues/13) Render data using @primicio/helpers package
