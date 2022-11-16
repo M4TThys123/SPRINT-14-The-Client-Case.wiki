@@ -162,7 +162,12 @@ Na mijn eerste
 ## [#15](https://github.com/M4TThys123/SPRINT-14-The-Client-Case/issues/15) Make a working Nav
 
 ## [#24](https://github.com/M4TThys123/SPRINT-14-The-Client-Case/issues/24) Merge svelte-navigation and the project
-Ik heb gewerkt in een aparte git repo [Svelte-Navigation](https://github.com/M4TThys123/Svelte-Nagivation), om te testen. Ik ben begonnen met het herschrijven van de code. 
+Ik heb gewerkt in een aparte git repo [📁 Svelte-Navigation](https://github.com/M4TThys123/Svelte-Nagivation), om te testen. Ik ben begonnen met het herschrijven van de code.  
+[🌐 Live Versie](https://svelte-nagivation.vercel.app/v4)
+
+### Versie 1 & 2
+![V1-2](https://user-images.githubusercontent.com/70703948/202316393-e32327d9-5b3e-4a76-ba6c-d2a0b97e8a59.png)
+
 - In v1 heb ik een `sidenav` gebouwd,  `sidenav-animatie` ontworpen en een `toggle sidenav` functie schreven.
 ```html
   <button class="closebtn" on:click={handleNav}>&times;</button>
@@ -184,6 +189,10 @@ function handleNav() {
     navOpen = !navOpen;
   }
 ```
+
+### Versie 3 & 4
+![V3-4](https://user-images.githubusercontent.com/70703948/202316723-08c88ff5-3652-42f7-8100-798ef56c8115.png)
+
 - In v2 heb ik een `array` gemaakt waar alle paragrafen van hoofdstuk 1 in staan.
 ```JavaScript
   const hoofdstuk1 = [
@@ -219,6 +228,9 @@ function handleNav() {
     </li>
   {/each}
 ```
+### Versie 5 & 6
+![V5-6](https://user-images.githubusercontent.com/70703948/202316796-d717a285-743d-481b-b6d4-4de0538d3e27.png)
+
 - In v5 heb een active class gemaakt voor de de hoofdstuk buttons
 ```svelte
     <button on:click={navButtonEen} class:button__active={navHoofdstuk == hoofdstuk1}>H1</button>
