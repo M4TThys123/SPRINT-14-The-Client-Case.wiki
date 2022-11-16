@@ -165,7 +165,7 @@ Na mijn eerste
 Ik heb gewerkt in een aparte git repo, om te testen. Ik ben begonnen met het herschrijven van de code.
 <br>
 [📁 Svelte-Navigation](https://github.com/M4TThys123/Svelte-Nagivation)  
-[🌐 Live Versie](https://svelte-nagivation.vercel.app/v4)
+[🌐 Live Versie](https://svelte-nagivation.vercel.app/v4) </br>
 [♻️ Merged & refactored code from Svelte-Navigation #24 ](https://github.com/M4TThys123/SPRINT-14-The-Client-Case/commit/c8cf89e144e21788eb37604e075ae8df6992a8b3) `Commit` 
 
 ### Versie 1 & 2
