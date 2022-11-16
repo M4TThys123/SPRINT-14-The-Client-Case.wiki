@@ -1,1 +1,1 @@
-Testen - bijvoorbeeld: Unit testing (TDD), System test, User test, device lab test, A\B testing.
+![afbeelding](https://user-images.githubusercontent.com/70703948/202319900-8d76bb76-718d-4849-8727-c315091a47fb.png)
