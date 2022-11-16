@@ -5,7 +5,7 @@
 ### 🏠 Homepage
 ![Homepage](https://user-images.githubusercontent.com/70703948/199254147-76554cce-61c7-479e-9078-3f7b920fd236.png)
 
-Op deze schets de `Homepagina` met alle HTML elementen er bij. Ik heb ervoor gekozen om niet te veel af te wijken van de originele website.
+Op deze schets zie je de `Homepagina` met alle HTML elementen er bij. Ik heb ervoor gekozen om niet te veel af te wijken van de originele website.
 
 ### 🔥 Hoofdstukken & Paragrafen ⚡️ 
 
@@ -40,8 +40,10 @@ Op **1.3** zie je ```Paragraaf 1.3``` met aan de bovenkant de `Hoofdstuk 1.0` he
 
 ## [#19](https://github.com/M4TThys123/SPRINT-14-The-Client-Case/issues/15) Sketch a Responsive nav ✍️
 ![Nav1](https://user-images.githubusercontent.com/70703948/202165521-ac489b28-5f1a-45eb-86bd-0cbef4b7c85f.png)
+Op deze schets zie je de Hifi `Navigatie` met de to do list erbij. Ik heb ervoor gekozen om om mij te laten inspireren door de navigatie van Discord. Ik heb de ontwerpbeslissing genomen om de navigatie op te delen in 4 hoofdstukken en de bijbehorende paragrafen. 
 
 ![Nav2](https://user-images.githubusercontent.com/70703948/202165525-c4e2b131-32d0-47c9-a5fe-ebffdd4ede72.png)
+Op deze schets zie je de eerste versie van de `Navigatie`. Ik heb ervoor gekozen om als de nav niet actief is deze te verstoppen. Ik heb de ontwerpbeslissing genomen om dit te doen met `width` 0 bij niet active en de echte `width` bij active.
 
 ![Nav3](https://user-images.githubusercontent.com/70703948/202165529-d31da06f-86bb-4eee-8bd8-bb802b2eadb1.png)
 
