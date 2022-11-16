@@ -18,8 +18,25 @@ Op **1.2** zie je ```Paragraaf 1.2``` met aan de bovenkant de `Hoofdstuk 1.0` he
 Op **1.3** zie je ```Paragraaf 1.3``` met aan de bovenkant de `Hoofdstuk 1.0` header. Daarnaast bevat deze schets mijn vorige en volgende component waarmee je door de pagina's kunt sliden.
 
 
-## [#16](https://github.com/M4TThys123/SPRINT-14-The-Client-Case/issues/16) Make a prototype in XD
+## [#16](https://github.com/M4TThys123/SPRINT-14-The-Client-Case/issues/16) Make a prototype in XD 💻
 
+### Eerste versie van `page`
+![wiki1](https://user-images.githubusercontent.com/70703948/199250640-d42216d0-f42f-4341-b087-e047a8704dac.png)
+* Op `V1` heb ik de design keuze gemaakt om af te wijken van de originele website. Dat zie je aan het icoontje die ik in de pagina header heb gestopt. Daarnaast heb ik de heading niet meer in in het midden staan. En tenslotte heb ik het hoofdstuk omschrijving buiten de header gezet.
+* Op `V2` heb ik het icoontje veranderd naar een robot.
+* Op `V3` heb ik het hamburger menu icoon aangepast. Ik heb de ontwerp beslissing gemaakt om deze groter te maken na het testen op mijn mobiel. Daarnaast heb ik een functie toegevoegd, waarmee je kunt zien hoeveel artikelen je nog niet gelezen hebt.
+
+### Eerste iteraties van `navigatie`
+![Wiki2](https://user-images.githubusercontent.com/70703948/199250647-bd800a14-c30e-4deb-96a5-303a7320024b.png)
+* Op `V1` heb ik een side navigatie gemaakt. Ik heb mij voor deze ontwerp beslissing laten inspireren door de Discord app en Prismic.io website.
+* Op `V2` heb ik geëxperimenteerd met een ander kleur voor de icoontjes.
+* Op `V3` heb ik de van een hoofdstuk alle paragrafen weer gegeven. Daarnaast heb ik ongelezen artikelen functie toegevoegd.
+
+### Tweede iterateies van `navigatie`
+![wiki3](https://user-images.githubusercontent.com/70703948/199250652-b36a7306-ca84-4e20-9f9a-9ee858b10fbb.png)
+* Op `V1` heb ik een donker thema gemaakt voor het menu. Daarnaast heb ik extra vorm van hiërarchie toegevoegd. Het icoontje aan de linker kant heeft een kleinere border radius. Daarnaast zie je ook in het wit op welke pagina je zit.
+* Op `V2` heb ik geëxperimenteerd met een extra regel met benaming omdat het nog niet duidelijk was op welke pagina je je bevind.
+* Op `V3` heb ik de kleur van de icoontjes veranderd naar wit: `#F0EBF0`. Daarnaast heb ik de kleur van de pagina functie veranderd naar rood: `#DB504C`. Tenslotte heb ik de ontwerp beslissing genomen om de icoontjes te veranderen naar een boekje met het hoofdstuk nummer er in. Het is nu een stuk duidelijker op welke pagina je zit. 
 
 ## [#19](https://github.com/M4TThys123/SPRINT-14-The-Client-Case/issues/15) Sketch a Responsive nav
 
