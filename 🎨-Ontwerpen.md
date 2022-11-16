@@ -45,6 +45,7 @@ Op **1.3** zie je ```Paragraaf 1.3``` met aan de bovenkant de `Hoofdstuk 1.0` he
 
 ![Nav3](https://user-images.githubusercontent.com/70703948/202165529-d31da06f-86bb-4eee-8bd8-bb802b2eadb1.png)
 
-![Nav4](https://user-images.githubusercontent.com/70703948/202165540-44379509-08d6-4549-829a-ffe1a6548472.png)
+![Nav4](https://user-images.githubusercontent.com/70703948/202165744-8fd4107a-9f8b-4140-8718-cec63a6b284a.png)
+
 
 [🔨 Bouwfase](https://github.com/M4TThys123/SPRINT-14-The-Client-Case/wiki/%F0%9F%94%A8-Bouwen)
