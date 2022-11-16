@@ -9,12 +9,6 @@ Deze sprint is het de bedoeling dat ik een website maak voor CMD met `SvelteKit`
 * [#5](https://github.com/M4TThys123/SPRINT-14-The-Client-Case/issues/5) Create `homepage` in Prismic.io
 * [#6](https://github.com/M4TThys123/SPRINT-14-The-Client-Case/issues/6) Create `hoofdstuk` document in Prismic.io 
 * [#7](https://github.com/M4TThys123/SPRINT-14-The-Client-Case/issues/7) Create `paragraaf` documents in Prismic.io 
-* [#7](https://github.com/M4TThys123/SPRINT-14-The-Client-Case/issues/7) Create `paragraaf` documents in Prismic.io 
-
-* [#7](https://github.com/M4TThys123/SPRINT-14-The-Client-Case/issues/7) Create `paragraaf` documents in Prismic.io 
-
-* [#7](https://github.com/M4TThys123/SPRINT-14-The-Client-Case/issues/7) Create `paragraaf` documents in Prismic.io 
-
 
 
 # Coding conventies
