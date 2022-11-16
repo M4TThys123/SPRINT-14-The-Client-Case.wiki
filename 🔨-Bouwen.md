@@ -214,7 +214,7 @@ function handleNav() {
     console.log(`de nav verandert naar h1`)
     navHoofdstuk = hoofdstuk1
   }
-``
+```
 - In v4 heb ik een heb ik een SvelteKit `{#each}` loop geschreven die de nav array gebruikt om dynamisch 
 ```html
   {#each navHoofdstuk as paragraaf}
