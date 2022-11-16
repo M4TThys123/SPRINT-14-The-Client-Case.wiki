@@ -14,6 +14,7 @@ Deze sprint is het de bedoeling dat ik een website maak voor CMD met `SvelteKit`
 * [#9](https://github.com/M4TThys123/SPRINT-14-The-Client-Case/issues/9) Make a SvetleKit - Primsic.io connection
 * [#10](https://github.com/M4TThys123/SPRINT-14-The-Client-Case/issues/10) Fetch Prismic.io data
 * [#11](https://github.com/M4TThys123/SPRINT-14-The-Client-Case/issues/11) Render basic Prismic.io data in Sveltekit
+* #12](https://github.com/M4TThys123/SPRINT-14-The-Client-Case/issues/12) Learn how to render data using the @primicio/helpers package 
 * [#13](https://github.com/M4TThys123/SPRINT-14-The-Client-Case/issues/13) Render data using @primicio/helpers package
 * [#14](https://github.com/M4TThys123/SPRINT-14-The-Client-Case/issues/14) Publish SvletKit app on Vercel
 * [#19](https://github.com/M4TThys123/SPRINT-14-The-Client-Case/issues/15) Sketch a Responsive nav 
