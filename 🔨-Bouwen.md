@@ -162,8 +162,11 @@ Na mijn eerste
 ## [#15](https://github.com/M4TThys123/SPRINT-14-The-Client-Case/issues/15) Make a working Nav
 
 ## [#24](https://github.com/M4TThys123/SPRINT-14-The-Client-Case/issues/24) Merge svelte-navigation and the project
-Ik heb gewerkt in een aparte git repo [📁 Svelte-Navigation](https://github.com/M4TThys123/Svelte-Nagivation), om te testen. Ik ben begonnen met het herschrijven van de code.  
+Ik heb gewerkt in een aparte git repo, om te testen. Ik ben begonnen met het herschrijven van de code.
+<br>
+[📁 Svelte-Navigation](https://github.com/M4TThys123/Svelte-Nagivation)  
 [🌐 Live Versie](https://svelte-nagivation.vercel.app/v4)
+Commit [♻️ Merged & refactored code from Svelte-Navigation #24 ](s)
 
 ### Versie 1 & 2
 ![V1-2](https://user-images.githubusercontent.com/70703948/202316393-e32327d9-5b3e-4a76-ba6c-d2a0b97e8a59.png)
