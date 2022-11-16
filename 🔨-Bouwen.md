@@ -162,5 +162,68 @@ Na mijn eerste
 ## [#15](https://github.com/M4TThys123/SPRINT-14-The-Client-Case/issues/15) Make a working Nav
 
 ## [#24](https://github.com/M4TThys123/SPRINT-14-The-Client-Case/issues/24) Merge svelte-navigation and the project
+Ik heb gewerkt in een aparte git repo [Svelte-Navigation](https://github.com/M4TThys123/Svelte-Nagivation), om te testen. Ik ben begonnen met het herschrijven van de code. 
+- In v1 heb ik een `sidenav` gebouwd,  `sidenav-animatie` ontworpen en een `toggle sidenav` functie schreven.
+```html
+  <button class="closebtn" on:click={handleNav}>&times;</button>
+```
+```css
+  .pushMainToRight {
+    position: absolute;
+    transform: translate3d(472px, 0, 0);
+  }
+
+  .open {
+    width: 472px; 
+  }
+```
+```JavaScript
+let navOpen = false;
+
+function handleNav() {
+    navOpen = !navOpen;
+  }
+```
+- In v2 heb ik een `array` gemaakt waar alle paragrafen van hoofdstuk 1 in staan.
+```JavaScript
+  const hoofdstuk1 = [
+    {
+      id: 1.1,
+      name: "1.1 Humanity-centered digital designers",
+      route: "/v2",
+      hoofdstuk: 1,
+      apiId: 5
+    },
+]
+```
+- In v3 heb ik hoofdstuk `buttons` met een `on:click` functie.
+```html
+    <button on:click={navButtonEen}>H1</button>
+```
+```javascript
+  function navButtonEen(){
+    console.log(`de nav verandert naar h1`)
+    navHoofdstuk = hoofdstuk1
+  }
+``
+- In v4 heb ik een heb ik een SvelteKit `{#each}` loop geschreven die de nav array gebruikt om dynamisch 
+```html
+  {#each navHoofdstuk as paragraaf}
+    <li class:nav__item--active={$page.url.pathname === paragraaf.route}>
+      <a
+        href={paragraaf.route}
+        class:nav__link--active={$page.url.pathname === paragraaf.route}
+      >
+        {paragraaf.name}
+      </a>
+    </li>
+  {/each}
+```
+- In v5 heb een active class gemaakt voor de de hoofdstuk buttons
+```svelte
+    <button on:click={navButtonEen} class:button__active={navHoofdstuk == hoofdstuk1}>H1</button>
+```
+- In de finished versie heb ik alle code van de versies samengevoegd en aangepast aan de code van de main repo. Zodat ik alleen maar deze code kan pasten.
+
 
 [⚙️ Intergreerfase](https://github.com/M4TThys123/SPRINT-14-The-Client-Case/wiki/%E2%9A%99%EF%B8%8F-Integreren)
