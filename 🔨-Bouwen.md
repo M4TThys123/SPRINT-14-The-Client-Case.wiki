@@ -158,8 +158,10 @@ En de `app.html` link je deze file.
 <link rel="stylesheet" href="%sveltekit.assets%/style.css" />
 ```
 # `SideNavigaiton`
-Na mijn eerste 
-## [#15](https://github.com/M4TThys123/SPRINT-14-The-Client-Case/issues/15) Make a working Nav
+Als eerste heb ik mijn schetsen en XD Prototype nagemaakt. Vervolgens heb ik statische links toegevoegd. De `CSS` en `HTML` was klaar, maar ik het lukt mij niet om `JavaScript werkend te krijgen. De oorzaak hiervan was dat ik werkt met 3 components die niet met elkaar kunnen communiceren. Ik wist nog niet hoe ik deze error kon fixen, dus ben ik terug gegaan naar mijn 2e cycle door de DLC. 
+
+Hiervoor heb ik ik nieuwe schetsen gemaakt, die zie je hier. Ik ben gaan bouwen in een aparte repo.
+* [✏️ Nieuw schetsen nav](https://github.com/M4TThys123/SPRINT-14-The-Client-Case/wiki/%F0%9F%8E%A8-Ontwerpen#2e-itteratie)
 
 ## [#24](https://github.com/M4TThys123/SPRINT-14-The-Client-Case/issues/24) Merge svelte-navigation and the project
 Ik heb gewerkt in een aparte git repo, om te testen. Ik ben begonnen met het herschrijven van de code.
