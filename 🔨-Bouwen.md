@@ -166,7 +166,7 @@ Ik heb gewerkt in een aparte git repo, om te testen. Ik ben begonnen met het her
 <br>
 [📁 Svelte-Navigation](https://github.com/M4TThys123/Svelte-Nagivation)  
 [🌐 Live Versie](https://svelte-nagivation.vercel.app/v4)
-Commit [♻️ Merged & refactored code from Svelte-Navigation #24 ](s)
+[♻️ Merged & refactored code from Svelte-Navigation #24 ](https://github.com/M4TThys123/SPRINT-14-The-Client-Case/commit/c8cf89e144e21788eb37604e075ae8df6992a8b3) `Commit` 
 
 ### Versie 1 & 2
 ![V1-2](https://user-images.githubusercontent.com/70703948/202316393-e32327d9-5b3e-4a76-ba6c-d2a0b97e8a59.png)
