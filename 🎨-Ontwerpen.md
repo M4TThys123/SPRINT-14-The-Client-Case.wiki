@@ -1,6 +1,6 @@
 
 # Afhandelen van [🛑 Issues](https://github.com/M4TThys123/SPRINT-14-The-Client-Case/issues)
-## [#1](https://github.com/M4TThys123/SPRINT-14-The-Client-Case/issues/1) Sketch a design
+## [#1](https://github.com/M4TThys123/SPRINT-14-The-Client-Case/issues/1) Sketch a design ✍️
 
 ### 🏠 Homepage
 ![Homepage](https://user-images.githubusercontent.com/70703948/199254147-76554cce-61c7-479e-9078-3f7b920fd236.png)
@@ -38,8 +38,13 @@ Op **1.3** zie je ```Paragraaf 1.3``` met aan de bovenkant de `Hoofdstuk 1.0` he
 * Op `V2` heb ik geëxperimenteerd met een extra regel met benaming omdat het nog niet duidelijk was op welke pagina je je bevind.
 * Op `V3` heb ik de kleur van de icoontjes veranderd naar wit: `#F0EBF0`. Daarnaast heb ik de kleur van de pagina functie veranderd naar rood: `#DB504C`. Tenslotte heb ik de ontwerp beslissing genomen om de icoontjes te veranderen naar een boekje met het hoofdstuk nummer er in. Het is nu een stuk duidelijker op welke pagina je zit. 
 
-## [#19](https://github.com/M4TThys123/SPRINT-14-The-Client-Case/issues/15) Sketch a Responsive nav
+## [#19](https://github.com/M4TThys123/SPRINT-14-The-Client-Case/issues/15) Sketch a Responsive nav ✍️
+![Nav1](https://user-images.githubusercontent.com/70703948/202165521-ac489b28-5f1a-45eb-86bd-0cbef4b7c85f.png)
 
+![Nav2](https://user-images.githubusercontent.com/70703948/202165525-c4e2b131-32d0-47c9-a5fe-ebffdd4ede72.png)
 
+![Nav3](https://user-images.githubusercontent.com/70703948/202165529-d31da06f-86bb-4eee-8bd8-bb802b2eadb1.png)
+
+![Nav4](https://user-images.githubusercontent.com/70703948/202165540-44379509-08d6-4549-829a-ffe1a6548472.png)
 
 [🔨 Bouwfase](https://github.com/M4TThys123/SPRINT-14-The-Client-Case/wiki/%F0%9F%94%A8-Bouwen)
