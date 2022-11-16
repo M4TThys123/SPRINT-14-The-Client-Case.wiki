@@ -49,7 +49,7 @@ Om te starten overschrijven we de inhoud van `~/src/routes/+page.svelte` (homepa
 We gaan gebruik maken van twee packages om te werken met Prismic in Svelte.
 - `@prismicio/client` is voor het fetching van content uit de API
 ```css
-npm install -D @prismicio/client @prismicio/helpers
+npm install -D @prismicio/client
 ```
 
 ### prismicClient.js
@@ -106,6 +106,7 @@ export async function get({ fetch }) {
 
 Deze endpoint heet +`Page.js`. Deze queriet de API voor een homepage component. Als het een document vind, geeft het deze terug. Anders geeft het een error.
 
+## [#11](https://github.com/M4TThys123/SPRINT-14-The-Client-Case/issues/11) Render basic Prismic.io data in Sveltekit
 ### +page.svelte
 
 Nu gaan de raw API response ophalen d.m.v. `stringify` om te kijken of de api goed verbonden is. Dot gaan we doen in  `+page.svelte`
@@ -123,9 +124,23 @@ Nu gaan de raw API response ophalen d.m.v. `stringify` om te kijken of de api go
 </main>
 ```
 
-## [#11](https://github.com/M4TThys123/SPRINT-14-The-Client-Case/issues/11) Render basic Prismic.io data in Sveltekit
-## [#12](https://github.com/M4TThys123/SPRINT-14-The-Client-Case/issues/12) Learn how to render data using the @primicio/helpers package 
 ## [#13](https://github.com/M4TThys123/SPRINT-14-The-Client-Case/issues/13) Render data using @primicio/helpers package
+```Javascript
+import * as prismicH from "@prismicio/helpers";
+const humanity = 5; //1.1
+const arrHumanity = data.documents[humanity].data;
+```
+
+```HTML
+<section>
+  <span>{arrHumanity.hoofdstuk}</span>
+  <h2>Werkt nog niet</h2>
+  <div>
+    {@html prismicH.asHTML(arrHumanity.content)}
+  </div>
+</section>
+```
+
 ## [#15](https://github.com/M4TThys123/SPRINT-14-The-Client-Case/issues/15) Make a working Nav
 ## [#21](https://github.com/M4TThys123/SPRINT-14-The-Client-Case/issues/21) Make a local images map
 ## [#22](https://github.com/M4TThys123/SPRINT-14-The-Client-Case/issues/22) Change nav buttons to images
