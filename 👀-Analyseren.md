@@ -1,5 +1,7 @@
 Deze sprint is het de bedoeling dat ik een website maak voor CMD met `SvelteKit` op basis van `Prismic.io`. Ik heb mij vooral gefocust op de navigatie. Een groot deel van de analyse fase heb ik doorloopt bij de [Content First Deeltaak](https://github.com/M4TThys123/SPRINT-14-Content-First/wiki). Echter heb ik wel nog een feature lijst opgesteld en op basis daarvan heb ik mijn issues aangemaakt.
 
+Daarnaast heb ik gewerkt aan de [📄 Client-Case-Briefing-Debriefing](https://github.com/M4TThys123/SRINT-14-Debriefing/blob/main/README.md) leertaak.
+
 
 # [Lijst van 🛑 Issues](https://github.com/M4TThys123/SPRINT-14-The-Client-Case/issues)
 * [#1](https://github.com/M4TThys123/SPRINT-14-The-Client-Case/issues/1) Sketch a design
