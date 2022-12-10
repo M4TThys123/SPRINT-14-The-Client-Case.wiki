@@ -25,17 +25,17 @@ Hier zie je weer dat ik de placeholders heb gevuld met de content.
 
 ## [#8](https://github.com/M4TThys123/SPRINT-14-The-Client-Case/issues/8) Create a SvetleKit Application
 ### **Setup in de terminal**
-```css
+```bash
 npm create svelte@latest my-app
 ```
 
 ### Selecteer de map en installeer  de dependencies
-```css
+```bash
 npm install
 ```
 
 ### Run de app in dev mode
-```css
+```bash
 npm run dev
 ```
 Nu kun je de app openen in je browser [http://localhost:5173/](http://localhost:5173/)
