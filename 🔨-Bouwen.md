@@ -84,7 +84,7 @@ Nu gaan we een endpoint maken om content te fetchen van de repo. Maak het bestan
 
 `~/src/routes/+page.js`
 
-```jsx
+```js
 import createClient from '$lib/prismicio'
 
 export async function get({ fetch }) {
