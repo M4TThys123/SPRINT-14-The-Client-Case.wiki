@@ -4,8 +4,8 @@ Gebaseerd op deze [[tutorial](https://prismic.io/blog/svelte-sveltekit-tutorial)
 
 ### Goede bronnen
 
-- **[[Learn Svelte Crash Course Through Project | Full Episode](https://www.youtube.com/watch?v=B2c8mG8OF1A)](https://www.youtube.com/watch?v=B2c8mG8OF1A)**
-- **[[Data Fetching with new +page.js in Sveltekit](https://www.youtube.com/watch?v=g23Xz6Gm-yw&t=208s)](https://www.youtube.com/watch?v=g23Xz6Gm-yw&t=208s)**
+- [Learn Svelte Crash Course Through Project | Full Episode](https://www.youtube.com/watch?v=B2c8mG8OF1A)](https://www.youtube.com/watch?v=B2c8mG8OF1A)**
+- [Data Fetching with new +page.js in Sveltekit](https://www.youtube.com/watch?v=g23Xz6Gm-yw&t=208s)](https://www.youtube.com/watch?v=g23Xz6Gm-yw&t=208s)**
 - 
 
 # **What is Svelte?**
