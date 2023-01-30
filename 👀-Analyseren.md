@@ -6,7 +6,7 @@ Daarnaast heb ik gewerkt aan de [📄 Client-Case-Briefing-Debriefing](https://g
 * Versiebeheer
 * Redesign
 * Versiebeheer
-* Navigatie
+* Beter Navigatie
 
 
 # [Lijst van 🛑 Issues](https://github.com/M4TThys123/SPRINT-14-The-Client-Case/issues)
