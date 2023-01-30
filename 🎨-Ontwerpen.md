@@ -17,6 +17,8 @@ Op **1.2** zie je ```Paragraaf 1.2``` met aan de bovenkant de `Hoofdstuk 1.0` he
 
 Op **1.3** zie je ```Paragraaf 1.3``` met aan de bovenkant de `Hoofdstuk 1.0` header. Daarnaast bevat deze schets mijn vorige en volgende component waarmee je door de pagina's kunt sliden.
 
+## Inspratie
+discord
 
 ## [#16](https://github.com/M4TThys123/SPRINT-14-The-Client-Case/issues/16) Make a prototype in XD 💻
 
