@@ -52,6 +52,7 @@ Aan de linker kant zie het eind design van de naviagatie gamaakt in Adobe XD. Op
 Aan de rechter kant zie je de schematische versie van mij mijn design. Op basis van deze schets ben ik begonnen in Adobe XD.
 
 ### 2e itteratie
+## Svelte beakdown schets
 Na het namaken van mijn originele design in Svelte kwam ik er achter dat ik dat ik een nieuwe iteratie moest maken. Hiervoor heb ik opnieuw de DLC doorlopen.
 ![Nav4](https://user-images.githubusercontent.com/70703948/202165744-8fd4107a-9f8b-4140-8718-cec63a6b284a.png)
 Op deze afbeelding zien je links de code die ik geschreven heb in Svelte, aangevuld met een schets van mijn prototype. 
